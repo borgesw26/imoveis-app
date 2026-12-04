@@ -1,5 +1,5 @@
 {
-  "backupDate": "2026-12-03T06:55:03.831Z",
+  "backupDate": "2026-12-04T14:38:50.648Z",
   "properties": {
     "4nTeFx11WsM1FUn8YUP8": {
       "name": "LUDCO",
@@ -684,6 +684,15 @@
       "date": "2026-06-13",
       "createdAt": "2026-06-13T10:32:08.790Z"
     },
+    "bqvqJwrj9IAVoVEnWInh": {
+      "propertyId": "4nTeFx11WsM1FUn8YUP8",
+      "type": "income",
+      "category": "Aluguel",
+      "description": "Aluguel Dezembro/2026 - LUDCO 1301",
+      "amount": 6405,
+      "date": "2026-12-03",
+      "createdAt": "2026-12-03T08:42:15.683Z"
+    },
     "c1ZK1g1KMzvZU6PTaHXo": {
       "propertyId": "X7UERC1m3BaieaM7drSs",
       "type": "income",
@@ -701,6 +710,15 @@
       "amount": 1416.69,
       "date": "2026-01-15",
       "createdAt": "2026-03-21T20:53:48.045Z"
+    },
+    "e33BpX4eBG0k7VByvFau": {
+      "propertyId": "lfSNhIVzCF7P987nLNZN",
+      "type": "income",
+      "category": "Aluguel",
+      "description": "Aluguel Dezembro/2026 - AQUARIUS 1305",
+      "amount": 637.92,
+      "date": "2026-12-03",
+      "createdAt": "2026-12-03T08:44:03.851Z"
     },
     "f7a0TaDeda5D4P6F99ta": {
       "propertyId": "lfSNhIVzCF7P987nLNZN",
