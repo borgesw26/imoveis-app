@@ -1,5 +1,5 @@
 {
-  "backupDate": "2026-12-15T01:19:22.955Z",
+  "backupDate": "2026-12-16T02:10:08.263Z",
   "properties": {
     "4nTeFx11WsM1FUn8YUP8": {
       "name": "LUDCO",
@@ -773,6 +773,15 @@
       "amount": 996.26,
       "date": "2026-02-15",
       "createdAt": "2026-03-21T20:36:57.296Z"
+    },
+    "hhKfnNUlUDUknQ5dphFS": {
+      "propertyId": "X7UERC1m3BaieaM7drSs",
+      "type": "income",
+      "category": "Aluguel",
+      "description": "Aluguel Dezembro/2026 - AQUARIUS 1103",
+      "amount": 1791.73,
+      "date": "2026-12-15",
+      "createdAt": "2026-12-15T15:49:35.159Z"
     },
     "iTvug1wOrfgmfnJ8FnEQ": {
       "propertyId": "4nTeFx11WsM1FUn8YUP8",
